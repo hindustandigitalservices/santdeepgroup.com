@@ -1,0 +1,31 @@
+
+/* Lead capture actions and shared modal */
+.lead-capture-actions{position:fixed;right:24px;bottom:105px;z-index:9998;display:flex;flex-direction:column;gap:12px}
+.lead-action-btn{width:58px;height:58px;border:0;border-radius:50%;display:flex;align-items:center;justify-content:center;gap:0;flex-direction:column;color:#fff;box-shadow:0 5px 18px rgba(0,0,0,.22);cursor:pointer;transition:transform .2s ease,box-shadow .2s ease;font:600 10px/1.1 Arial,sans-serif}
+.lead-action-btn i{font-size:21px;margin-bottom:3px}
+.lead-action-btn:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.lead-action-call{background:#153d23}.lead-action-whatsapp{background:#25d366}
+.lead-modal{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:18px}
+.lead-modal.is-open{display:flex}
+.lead-modal__backdrop{position:absolute;inset:0;background:rgba(8,18,12,.66);backdrop-filter:blur(3px)}
+.lead-modal__dialog{position:relative;z-index:1;width:min(100%,440px);max-height:calc(100vh - 36px);overflow:auto;background:#fff;border-radius:16px;padding:34px;box-shadow:0 20px 70px rgba(0,0,0,.25);animation:leadModalIn .2s ease}
+@keyframes leadModalIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.lead-modal__close{position:absolute;right:14px;top:10px;border:0;background:transparent;font-size:30px;line-height:1;color:#555;cursor:pointer}
+.lead-modal__eyebrow{margin:0 0 8px;color:#153d23;font-size:11px;font-weight:700;letter-spacing:2px}
+.lead-modal__dialog h3{margin:0 28px 8px 0;color:#17231a;font-size:25px;font-weight:700}
+.lead-modal__intro{margin:0 0 22px;color:#68716a;font-size:14px}
+.lead-modal__dialog label{display:block;margin:13px 0 6px;color:#26352b;font-size:13px;font-weight:600}
+.lead-modal__dialog input{width:100%;height:48px;border:1px solid #dce3dd;border-radius:8px;padding:0 13px;background:#fff;color:#222;outline:none}
+.lead-modal__dialog input:focus{border-color:#3d754d;box-shadow:0 0 0 3px rgba(21,61,35,.1)}
+.lead-modal__submit{width:100%;height:49px;margin-top:12px;border:0;border-radius:8px;background:#153d23;color:#fff;font-weight:700;cursor:pointer}
+.lead-modal__submit:disabled{opacity:.65;cursor:wait}
+.lead-modal__feedback{min-height:18px;margin:10px 0 0;font-size:13px;color:#b42318}
+.lead-modal__feedback.is-success{color:#237443}
+.lead-destination-list{display:grid;gap:11px}
+.lead-destination-option{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px;border:1px solid #dce3dd;border-radius:9px;color:#1d2c22;text-decoration:none;font-weight:700;transition:border-color .2s,background .2s}
+.lead-destination-option:hover{border-color:#153d23;background:#f4f8f4;color:#153d23}
+.lead-destination-option small{display:block;margin-top:3px;color:#6a746d;font-weight:400}
+.lead-destination-option i{color:#153d23}
+.lead-form-feedback{margin-top:12px;font-size:14px}
+.lead-form-feedback.is-error{color:#b42318}.lead-form-feedback.is-success{color:#237443}
+@media(max-width:575px){.lead-capture-actions{right:14px;bottom:90px;gap:10px}.lead-action-btn{width:52px;height:52px}.lead-modal__dialog{padding:28px 22px}.lead-modal__dialog h3{font-size:22px}}
